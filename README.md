@@ -153,3 +153,7 @@ business/
 ## License
 
 No license has been defined yet. Add one before distributing the project publicly.
+
+---
+
+Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)
